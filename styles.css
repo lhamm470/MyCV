@@ -1,0 +1,90 @@
+html {
+    font-size: 20px;
+}
+
+body {
+    background-color: #0d0d0d;;
+    color: white;
+    margin: 0;
+    padding: 0;
+    font-family: "Lato", sans-serif;
+    line-height: 1.5;
+}
+
+h2 {
+    font-family:'Times New Roman', Times, serif
+}
+
+.container {
+    background-color: #1d1d1d;
+    width: 1000px;
+    max-width: 100%;
+    margin: auto;
+    padding-top: 50px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.centered {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.centered>* {
+    margin: 0;
+}
+
+#title {
+    font-family: "Lobster", sans-serif;
+}
+
+#headshot {
+    width: 300px;
+    border: 10px solid gray;
+    border-radius: 50%;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+#description {
+    font-size: 1rem;
+    margin-bottom: 70px;
+}
+
+#skills {
+    margin-bottom: 70px;
+}
+
+#education-work-experience {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+#education {
+    margin-right: 30px;
+}
+
+#work-experience {
+    margin-left: 30px;
+}
+
+a {
+    color: lightblue;
+}
+
+footer {
+    background-color: #4d4d4d;
+    margin: 0px;
+    padding: 20px;
+}
+
+footer * {
+    margin: 0px;
+}
+
+#footer {
+    display: grid;
+    grid-template-columns: 200px 400px 300px;
+}
